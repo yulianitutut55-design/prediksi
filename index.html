@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bot Prediksi Higgs Domino Crash</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #1a2a6c 0%, #b21f1f 50%, #fdbb2d 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 380px;
+            margin: 30px auto;
+            background: white;
+            border-radius: 16px;
+            padding: 25px;
+            box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+        }
+        .bot-header {
+            text-align: center;
+            margin-bottom: 25px;
+        }
+        .bot-header img {
+            width: 80px;
+            margin-bottom: 10px;
+        }
+        .bot-header h2 {
+            color: #b21f1f;
+            font-size: 1.4rem;
+        }
+        .input-area {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            margin-bottom: 8px;
+            color: #333;
+            font-weight: 600;
+        }
+        select, input {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            background: #f9f9f9;
+        }
+        .predict-btn {
+            width: 100%;
+            padding: 14px;
+            background: #b21f1f;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+            margin-bottom: 20px;
+        }
+        .predict-btn:hover {
+            background: #8c1818;
+        }
+        .result-box {
+            padding: 20px;
+            background: #f5f5f5;
+            border-radius: 8px;
+            display: none;
+        }
+        .result-title {
+            color: #333;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+            text-align: center;
+        }
+        .result-text {
+            color: #444;
+            font-size: 1.1rem;
+            line-height: 1.6;
+            text-align: center;
+        }
+        .warning {
+            background: #fff3cd;
+            color: #856404;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            margin-bottom: 20px;
+            line-height: 1.5;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="bot-header">
+            <img src="https://cdn-icons-png.flaticon.com/512/3094/3094438.png" alt="Domino Icon">
+            <h2>🤖 Prediksi Crash Higgs Domino</h2>
+        </div>
+
+        <!-- Peringatan Penting -->
+        <div class="warning">
+            <strong>⚠️ PERINGATAN PENTING:</strong><br>
+            - Game Higgs Domino yang mengandung elemen perjudian adalah <strong>TERLARANG</strong> di Indonesia berdasarkan UU No. 7 Tahun 1974 tentang Larangan Perjudian.<br>
+            - Tidak ada sistem atau bot yang bisa memprediksi hasil game acak secara akurat.<br>
+            - Penggunaan game untuk perjudian dapat menyebabkan kerugian finansial, masalah keluarga, dan konsekuensi hukum.
+        </div>
+
+        <div class="input-area">
+            <label for="mode-game">Mode Crash:</label>
+            <select id="mode-game">
+                <option value="classic">Classic Crash</option>
+                <option value="turbo">Turbo Crash</option>
+                <option value="vip">VIP Crash</option>
+            </select>
+        </div>
+
+        <div class="input-area">
+            <label for="round-count">Jumlah Round Sebelumnya:</label>
+            <input type="number" id="round-count" min="1" max="20" placeholder="Masukkan 1-20">
+        </div>
+
+        <button class="predict-btn" onclick="showPrediction()">Tampilkan Prediksi</button>
+
+        <div class="result-box" id="prediction-result">
+            <h3 class="result-title">📊 Hasil Prediksi (HANYA UNTUK REFERENSI)</h3>
+            <p class="result-text" id="result-content"></p>
+        </div>
+    </div>
+
+    <script>
+        function showPrediction() {
+            const mode = document.getElementById('mode-game').value;
+            const round = document.getElementById('round-count').value;
+            const resultBox = document.getElementById('prediction-result');
+            const resultContent = document.getElementById('result-content');
+
+            if (!round) {
+                alert("Masukkan jumlah round sebelumnya!");
+                return;
+            }
+
+            // Logika prediksi SEMATA-MATA AKTIFITAS (tidak ada akurasi nyata)
+            const predictions = [
+                `Mode ${mode}: Prediksi nilai crash sekitar 1.5x - 2.3x. <br><strong>INGAT: Hasil acak dan tidak bisa diprediksi!</strong>`,
+                `Mode ${mode}: Prediksi nilai crash sekitar 2.8x - 4.1x. <br><strong>INGAT: Hasil acak dan tidak bisa diprediksi!</strong>`,
+                `Mode ${mode}: Prediksi nilai crash di bawah 1.2x atau di atas 5x. <br><strong>INGAT: Hasil acak dan tidak bisa diprediksi!</strong>`
+            ];
+
+            const randomRes = predictions[Math.floor(Math.random() * predictions.length)];
+            resultContent.innerHTML = randomRes;
+            resultBox.style.display = "block";
+        }
+    </script>
+</body>
+  </html>
+  
